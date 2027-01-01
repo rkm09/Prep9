@@ -1,7 +1,5 @@
 package daily.hard;
 
-import java.util.*;
-
 public class MaxProfit3530 {
     static void main() {
         int[][] edges = {{0,1}, {0,2}};
